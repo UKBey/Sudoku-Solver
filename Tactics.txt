@@ -1,0 +1,26 @@
+
+==============================
+ TECHNIQUE         | FUNCTION              | STATUS
+==============================
+ Last Free Cell    | nakedOnes()           | +
+ Last Remaining    | oneInSquares()        | +
+ Last Possible Num | nakedOnes()           | +
+ Notes (options)   | options[9][9][9]      | +
+------------------------------
+ Obvious Singles   | nakedOnes()           | +
+ Obvious Pairs     | —                     | -
+ Obvious Triples   | —                     | -
+------------------------------
+ Hidden Singles    | oneInSquares()        | +
+                   | oneInRows()           | +
+                   | oneInCols()           | +
+ Hidden Pairs      | secretTwosThrees()    | + (box only)
+ Hidden Triples    | secretTwosThrees()    | + (box only)
+------------------------------
+ Pointing Pairs    | openTwosThrees()      | +
+ Pointing Triples  | openTwosThrees()      | +
+------------------------------
+ X-Wing            | —                     | -
+ Y-Wing            | —                     | -
+ Swordfish         | —                     | -
+==============================
