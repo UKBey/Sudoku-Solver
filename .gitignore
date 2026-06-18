@@ -1,3 +1,11 @@
+# Derleme ciktilari
 *.exe
+*.o
+*.obj
+sudokuai
+
+# Loglar
 log.txt
+
+# Editor / IDE
 .vscode/
